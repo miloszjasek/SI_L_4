@@ -9,13 +9,13 @@ KNOWLEDGE_PATH = "knowledge_1.txt"
 RAG_DB_PATH = "rag/rag_db_1.json"
 MAX_CHUNK_CHARS = 300
 
-
+# dodac komentarze
 def load_embedding_model(path):
     tokenizer = AutoTokenizer.from_pretrained(path)
     model = AutoModel.from_pretrained(path)
     return tokenizer, model
 
-
+#dziwnie dzieli na fragmenty
 def split_into_chunks(text, max_chars=MAX_CHUNK_CHARS):
     chunks = []
     for block in re.split(r"\n\s*\n", text.strip()):
