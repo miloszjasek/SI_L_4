@@ -1,0 +1,11 @@
+20 października 2025 roku na Politechnice Wrocławskiej odbyła się prelekcja na temat wykorzystania AI przy produkcji kodu.
+Podczas tego wydarzenia przemawiało czterech prelegentów w takiej kolejności: profesor Jan Nowak, doktor Krzysztof Polak, magister inżynier Tomasz Tomaszewski i inżynier Mateusz Zając.
+Profesor Jan Nowak wygłosił wystąpienie zatytułowane Wykorzystanie AI do sprawdzania kodu.
+Doktor Krzysztof Polak wygłosił wystąpienie zatytułowane Rola programisty w czasach vibe-codingu.
+Doktor Krzysztof Polak zapowiedział w swoim wystąpieniu, że znalezienie pracy przez młodych ludzi po studiach informatycznych stało się znacznie trudniejsze.
+Wystąpienie doktora Krzysztofa Polaka wzbudziło kontrowersje wśród publiczności.
+Magister inżynier Tomasz Tomaszewski skupił się w swoim wystąpieniu na roli AI w ciągłej integracji i wdrażaniu.
+Inżynier Mateusz Zając miał według harmonogramu wygłosić prelekcję zatytułowaną AI jako wsparcie współpracy zespołu.
+Inżynier Mateusz Zając nie zjawił się na wydarzeniu, więc jego prelekcja się nie odbyła.
+Największą popularnością wśród publiczności cieszyła się prezentacja profesora Jana Nowaka.
+Profesor Jan Nowak był ceniony za swój profesjonalizm i umiejętność przedstawiania tematu.

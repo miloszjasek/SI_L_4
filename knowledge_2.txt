@@ -1,0 +1,17 @@
+Tab. 1. Oceny z przedmiotu "Bazy danych" w grupie piątkowej.
+Nazwisko | Punkty | Ocena
+Zielinski | 19.0 | 5.0
+Kaczmarek | 14.5 | 4.0
+Mazur | 9.0 | 3.0
+
+Tab. 2. Cennik biletów na Festiwal Latających Latarni w 2024 roku.
+Rodzaj biletu | Cena | Dostepnosc
+Normalny | 25.0 | tak
+Ulgowy | 15.0 | tak
+Rodzinny | 60.0 | nie
+
+Tab. 3. Pomiary temperatury na trzech stacjach pogodowych w Kłodzku.
+Stacja | Temperatura | Wiatr
+Rynek | 14.2 | pn-zach
+Park | 13.8 | zach
+Stacja kolejowa | 15.1 | pd

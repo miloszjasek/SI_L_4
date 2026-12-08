@@ -1,3 +1,4 @@
 /llm/*
 /embedding_model/*
 /__pycache__/*
+/rag/

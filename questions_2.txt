@@ -1,0 +1,6 @@
+Jaką ocenę dostał Mazur?; 3.0
+Ile punktów zdobył Kaczmarek?; 14.5
+Ile kosztuje bilet ulgowy na festiwal?; 15.0
+Czy bilet rodzinny jest dostępny?; nie
+Jaka temperatura była na stacji w parku?; 13.8
+W którym miejscu w Kłodzku był najcieplej?; Stacja kolejowa (15.1)
